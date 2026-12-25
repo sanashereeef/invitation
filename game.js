@@ -1,95 +1,115 @@
 
+
 let player = localStorage.getItem("selectedCharacter");
 
 document.getElementById("player-welcome").innerHTML =
-    "DETECTIVE: " + player;
+    "WELCOME, DETECTIVE " + player + "! 💗";
+
+
+// NORMALIZE ANSWERS
+
+function normalizeAnswer(answer) {
+    return answer.toLowerCase().replace(/[^a-z0-9]/g, "");
+}
+
 
 // STAGE 1
+
 function checkAnswer1() {
 
-    let answer = document.getElementById("answer1").value.trim().toUpperCase();
+    let answer = document.getElementById("answer1").value;
 
-    if (answer === "MOMOS") {
+    if (normalizeAnswer(answer) === "momos") {
 
         document.getElementById("result1").innerHTML =
-            "Evidence accepted! You discovered the hidden word.";
+            "CORRECT! Evidence accepted! 💗";
 
         document.getElementById("stage2").classList.remove("locked");
 
     } else {
 
         document.getElementById("result1").innerHTML =
-            "Incorrect! Examine the bold letters again.";
+            "INCORRECT! Try again, Detective! 😈";
 
     }
+
 }
 
 
 // STAGE 2
+
 function checkAnswer2() {
 
-    let answer = document.getElementById("answer2").value
-        .trim().toLowerCase().replace(/\s/g, "");
+    let answer = document.getElementById("answer2").value;
 
-    if (answer === "drama,momos,korea,stickersanddiaries") {
+    let correctAnswer = "dramamomoskoreastickersanddiaries";
+
+    if (normalizeAnswer(answer) === correctAnswer) {
 
         document.getElementById("result2").innerHTML =
-            "Correct! The memory sequence has been decoded.";
+            "PERFECT! All memories decoded! 💗";
 
         document.getElementById("stage3").classList.remove("locked");
 
     } else {
 
         document.getElementById("result2").innerHTML =
-            "Wrong sequence! Check the symbols carefully.";
+            "WRONG ORDER! Think carefully! 😈";
 
     }
+
 }
 
 
 // STAGE 3
+
 function checkAnswer3() {
 
-    let answer = document.getElementById("answer3").value.trim().toUpperCase();
+    let answer = document.getElementById("answer3").value;
 
-    if (answer === "C") {
+    if (normalizeAnswer(answer) === "c") {
 
         document.getElementById("result3").innerHTML =
-            "Excellent detective work! Witness C was lying.";
+            "CORRECT! The liar has been exposed! 🎉";
 
         document.getElementById("stage4").classList.remove("locked");
 
     } else {
 
         document.getElementById("result3").innerHTML =
-            "That witness is telling the truth. Investigate again.";
+            "WRONG WITNESS! Try again! 😈";
 
     }
+
 }
 
 
 // STAGE 4
+
 function checkAnswer4() {
 
-    let answer = document.getElementById("answer4").value.trim().toUpperCase();
+    let answer = document.getElementById("answer4").value;
 
-    if (answer === "OKKA") {
+    if (normalizeAnswer(answer) === "okka") {
 
         document.getElementById("result4").innerHTML =
-            "CASE SOLVED! You have unlocked the secret invitation.";
+            "CASE SOLVED! YOU DID IT! 🎉💗";
 
-        document.getElementById("invitation-btn").style.display = "inline-block";
+        document.getElementById("invitation-btn").style.display =
+            "block";
 
     } else {
 
         document.getElementById("result4").innerHTML =
-            "Incorrect password. Think about Yooozzee's favourite word.";
+            "ACCESS DENIED! Wrong password! 😈";
 
     }
+
 }
 
 
-// FINAL PAGE
+// GO TO INVITATION
+
 function goToInvitation() {
 
     window.location.href = "invitation.html";

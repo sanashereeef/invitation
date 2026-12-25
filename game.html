@@ -1,6 +1,8 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -24,6 +26,8 @@
 
         <p id="player-welcome"></p>
 
+        <!-- STAGE 1 -->
+
         <div class="clue-box">
 
             <p class="level-number">STAGE 01 / 04</p>
@@ -43,8 +47,7 @@
 
             <p>
                 The five bold letters are not random.
-                Put them together to discover the hidden
-                word.
+                Put them together to discover the hidden word.
             </p>
 
             <input type="text" id="answer1" placeholder="Enter your answer">
@@ -54,6 +57,8 @@
             <p id="result1"></p>
 
         </div>
+
+        <!-- STAGE 2 -->
 
         <div class="clue-box locked" id="stage2">
 
@@ -73,9 +78,7 @@
                 🌍 = Her dream destinations
             </p>
 
-            <p>
-                Decode this sequence:
-            </p>
+            <p>Decode this sequence:</p>
 
             <h2>📺 → 🍜 → 🌍 → 🎀</h2>
 
@@ -90,6 +93,8 @@
             <p id="result2"></p>
 
         </div>
+
+        <!-- STAGE 3 -->
 
         <div class="clue-box locked" id="stage3">
 
@@ -119,6 +124,8 @@
 
         </div>
 
+        <!-- STAGE 4 -->
+
         <div class="clue-box locked" id="stage4">
 
             <p class="level-number">STAGE 04 / 04</p>
@@ -144,8 +151,15 @@
 
         </div>
 
-        <button id="invitation-btn" onclick="goToInvitation()">
+        <!-- FINAL INVITATION BUTTON -->
+
+        <button
+            id="invitation-btn"
+            style="display: none;"
+            onclick="goToInvitation()">
+
             REVEAL THE INVITATION 💌
+
         </button>
 
     </div>
