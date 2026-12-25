@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+    <title>DAY OUT</title>
+</head>
+
+<body>
+    <h1>BESTIE QUEST</h1>
+    <h3>The Secret Girls' Day Mission</h3>
+    <div class="maindiv">
+        <h2>SELECT YOUR CHARACTER</h2>
+        <div class="card">
+            <img src="cheema.jpg" alt="">
+            <button onclick="selectCharacter('Cheema')">CHEEMA</button>
+        </div>
+        <div class="card">
+            <img src="yazlyn.jpg" alt="">
+           <button onclick="selectCharacter('Yazlyn')">YAZLYN</button>
+        </div>
+        <div class="card">
+            <img src="neshry.jpg" alt="">
+          <button onclick="selectCharacter('Neshreen')">NESHREEN</button>
+        </div>
+        <div class="card">
+            <img src="maambi.jpg" alt="">
+          
+            <button onclick="selectCharacter('Maambi')">MAAMBI</button>
+            
+        </div>
+        <div class="welcome-area">
+    <h2 id="welcome-message">Choose your character!</h2>
+
+    <button id="continue-btn" onclick="goToStory()" style="display:none;">
+        CONTINUE →
+    </button>
+</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

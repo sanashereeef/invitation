@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bestie Interrogation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="story-container">
+
+        <h1>THE BESTIE INTERROGATION</h1>
+
+        <h2>CLASSIFIED FRIENDSHIP INVESTIGATION</h2>
+
+        <h3 id="player-welcome"></h3>
+
+        <p>Five questions. One bestie. No easy answers.</p>
+
+        <div class="story-box">
+
+            <h2>MISSION: KNOW YOOOZZZEE</h2>
+
+            <h3 id="question-number">QUESTION 1 / 5</h3>
+
+            <div class="question">
+
+                <h3 id="question-title"></h3>
+
+                <p id="question-text"></p>
+
+                <input
+                    type="text"
+                    id="answer"
+                    placeholder="Enter your answer..."
+                    autocomplete="off"
+                >
+
+                <button onclick="submitAnswer()">SUBMIT EVIDENCE</button>
+
+                <p id="feedback"></p>
+
+            </div>
+
+        </div>
+
+        <button
+            id="invitation-btn"
+            style="display:none;"
+            onclick="goToInvitation()">
+            UNLOCK THE INVITATION 💌
+        </button>
+
+    </div>
+
+    <script src="friendship.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BESTIE QUEST | Detective Case</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <h1>THE YOOOZZZEE FILES</h1>
+        <p class="game-subtitle">CLASSIFIED FRIENDSHIP INVESTIGATION</p>
+
+        <div class="case-header">
+            <span>CASE NO. 001</span>
+            <span>CONFIDENTIAL</span>
+        </div>
+
+        <h2>THE MISSING INVITATION</h2>
+
+        <p id="player-welcome"></p>
+
+        <div class="clue-box">
+
+            <p class="level-number">STAGE 01 / 04</p>
+
+            <h3>THE CORRUPTED DIARY</h3>
+
+            <p>
+                Detective, we recovered a damaged page from
+                Yooozzee's diary.
+            </p>
+
+            <p class="clue">
+                "Every <b>M</b>orning the <b>O</b>ld
+                <b>M</b>emories <b>O</b>ften
+                <b>S</b>urvive."
+            </p>
+
+            <p>
+                The five bold letters are not random.
+                Put them together to discover the hidden
+                word.
+            </p>
+
+            <input type="text" id="answer1" placeholder="Enter your answer">
+
+            <button onclick="checkAnswer1()">SUBMIT EVIDENCE</button>
+
+            <p id="result1"></p>
+
+        </div>
+
+        <div class="clue-box locked" id="stage2">
+
+            <p class="level-number">STAGE 02 / 04</p>
+
+            <h3>THE MEMORY SYMBOLS</h3>
+
+            <p>
+                Four symbols were found in the diary.
+                Match each symbol to the correct memory.
+            </p>
+
+            <p class="clue">
+                🍜 = Favourite food<br>
+                📺 = What she watches when sad<br>
+                🎀 = Things she collects but doesn't use<br>
+                🌍 = Her dream destinations
+            </p>
+
+            <p>
+                Decode this sequence:
+            </p>
+
+            <h2>📺 → 🍜 → 🌍 → 🎀</h2>
+
+            <p>
+                Enter the four answers in order, separated by commas.
+            </p>
+
+            <input type="text" id="answer2" placeholder="Your four answers">
+
+            <button onclick="checkAnswer2()">SUBMIT EVIDENCE</button>
+
+            <p id="result2"></p>
+
+        </div>
+
+        <div class="clue-box locked" id="stage3">
+
+            <p class="level-number">STAGE 03 / 04</p>
+
+            <h3>THE LIAR'S STATEMENT</h3>
+
+            <p>
+                Three witnesses gave statements about Yooozzee.
+                One statement is false.
+            </p>
+
+            <div class="clue">
+                <p>A. She watches dramas when she is sad.</p>
+                <p>B. Her favourite food is momos.</p>
+                <p>C. She loves using every diary she collects.</p>
+                <p>D. Her dream destinations include Korea and New York.</p>
+            </div>
+
+            <p>Which statement is the lie?</p>
+
+            <input type="text" id="answer3" placeholder="Enter A, B, C or D">
+
+            <button onclick="checkAnswer3()">SUBMIT EVIDENCE</button>
+
+            <p id="result3"></p>
+
+        </div>
+
+        <div class="clue-box locked" id="stage4">
+
+            <p class="level-number">STAGE 04 / 04</p>
+
+            <h3>THE FINAL PASSWORD</h3>
+
+            <p>
+                The last page contains a message:
+            </p>
+
+            <h2 class="final-code">OKKA</h2>
+
+            <p>
+                This is Yooozzee's most-used word.
+                Enter it exactly to unlock the final case file.
+            </p>
+
+            <input type="text" id="answer4" placeholder="Final password">
+
+            <button onclick="checkAnswer4()">UNLOCK THE FILE</button>
+
+            <p id="result4"></p>
+
+        </div>
+
+        <button id="invitation-btn" onclick="goToInvitation()">
+            REVEAL THE INVITATION 💌
+        </button>
+
+    </div>
+
+    <script src="game.js"></script>
+
+</body>
+</html>

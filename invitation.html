@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yooozzee's Secret Invitation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container invitation-container">
+
+        <p class="level-number">FINAL LEVEL · CASE SOLVED</p>
+
+        <h1>THE SECRET IS OUT!</h1>
+
+        <h2>YOU'RE OFFICIALLY INVITED 💌</h2>
+
+        <p>
+            Congratulations, detective!
+            You've successfully completed the Yooozzee investigation.
+        </p>
+
+        <div class="clue-box">
+
+            <h2>MISSION: GIRLS' DAY OUT</h2>
+
+            <p>
+                Four besties. One unforgettable day.
+                Now it's YOUR turn to make the plans!
+            </p>
+
+            <h3>01. WHERE SHOULD WE GO?</h3>
+
+       
+
+<div class="choice-group">
+
+    <button class="place-btn" onclick="choosePlace(this, 'Cute Cafe')">
+        ☕ Cute Cafe
+    </button>
+
+    <button class="place-btn" onclick="choosePlace(this, 'Beach Date')">
+        🌊 Beach Date
+    </button>
+
+    <button class="place-btn" onclick="choosePlace(this, 'Home Therapy')">
+        🏠 Home Therapy
+    </button>
+
+    <button class="place-btn" onclick="choosePlace(this, 'Picnic Date')">
+        🧺 Picnic Date
+    </button>
+
+</div>
+
+           
+<h3>02. WHEN SHOULD WE GO?</h3>
+
+<select id="outing-date" onchange="showCustomDate()">
+    <option value="">Choose our special day 💗</option>
+    <option value="31/12/2026">31/12/2026</option>
+    <option value="03/01/2027">03/01/2027</option>
+    <option value="suggest">I have another date! ✨</option>
+</select>
+
+<input
+    type="date"
+    id="custom-date"
+    style="display:none;"
+>
+
+
+
+    <div class="choice-group">
+
+    <button class="yes-btn" onclick="sayYes('YES! 💗')">
+        YES! 💗
+    </button>
+
+    <button class="yes-btn" onclick="sayYes('ABSOLUTELY! 😭💕')">
+        ABSOLUTELY! 😭💕
+    </button>
+
+    <button class="no-btn" id="runaway-btn"
+        onmouseenter="moveButton()">
+        NO 🙄
+    </button>
+
+</div>
+
+</div>
+
+            </div>
+
+            <div id="final-message"></div>
+
+        </div>
+
+    </div>
+    <div id="celebration"></div>
+
+    <script src="invitation.js"></script>
+
+</body>
+</html>

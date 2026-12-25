@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BESTIE QUEST - Story</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>BESTIE QUEST</h1>
+    <h3>THE SECRET GIRLS' DAY MISSION</h3>
+
+    <div class="maindiv story-container">
+
+        <p class="level">★ LEVEL 01 ★</p>
+
+        <h2>A MYSTERIOUS MESSAGE</h2>
+
+        <div class="story-box">
+
+            <h3 id="player-name">WELCOME, BESTIE!</h3>
+
+            <p id="story-text">
+                Something strange happened today...
+
+                A mysterious envelope appeared with four names written on it.
+
+                Cheema. Neshreen. Maambi. Yazlyn.
+
+                Inside was a message:
+
+                "Four girls. One friendship. A secret mission waiting to be discovered.
+
+                But first, you must prove that your friendship is unbreakable..."
+
+                Are you ready to discover the secret?
+            </p>
+
+        </div>
+
+        <h2>WHAT WILL YOU DO?</h2>
+
+        <div class="story-choices">
+
+            <button onclick="chooseOption(1)">
+                🔍 Open the mysterious envelope!
+            </button>
+
+            <button onclick="chooseOption(2)">
+                💗 Call the other three besties first!
+            </button>
+
+        </div>
+
+        <p id="choice-message"></p>
+
+        <button id="next-level" onclick="goToQuiz()" style="display:none;">
+            NEXT LEVEL →
+        </button>
+
+    </div>
+
+    <script src="story.js"></script>
+
+</body>
+
+</html>
